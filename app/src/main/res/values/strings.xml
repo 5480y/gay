@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">手势回放</string>
+    <string name="accessibility_service_name">手势回放辅助服务</string>
+    <string name="accessibility_service_description">仅在你点击录制或执行时捕获并重放屏幕手势。</string>
+</resources>
